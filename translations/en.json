@@ -21,9 +21,17 @@
     "en": { "alt": "English" }
   },
   "hero": {
-    "title": "This isn't just a burger. This is OUR burger.",
-    "subtitle": "Discover our favorite made from our own recipe – fresh, juicy, unforgettable.",
-    "cta": "Order now!"
+    "kicker": "Perfectly grilled",
+    "title": "100% Organic Black Angus",
+    "subtitle": "Carefully crafted burgers made from 100% Black Angus beef – exceptional quality, tenderness, and rich flavour. Made fresh every day from premium ingredients.",
+    "cta": "Order now!",
+    "chip1": "Hormone-free",
+    "chip2": "Antibiotic-free",
+    "chip3": "GMO-free"
+  },
+  "since": {
+    "eyebrow": "Since 2021",
+    "body": "We've been serving smash burgers in Komárno since 2021. Every recipe has been developed in-house and perfected through extensive testing. Our homemade sauces and fresh, premium-quality ingredients are what make our food truly unique."
   },
   "welcome": {
     "small": "Welcome to",

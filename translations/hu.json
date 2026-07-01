@@ -21,9 +21,17 @@
     "en": { "alt": "English" }
   },
   "hero": {
-    "title": "Ez nem csak egy burger. Ez a MI burgerünk.",
-    "subtitle": "Fedezd fel a saját recept alapján készült kedvencünket – friss, szaftos, felejthetetlen.",
-    "cta": "Rendelj most!"
+    "kicker": "Tökéletesre grillezve",
+    "title": "100% BIO Black Angus",
+    "subtitle": "Gondosan elkészített hamburgerek 100% Black Angus marhahúsból – kiemelkedő minőség, szaftosság és gazdag ízvilág. Minden nap friss, prémium alapanyagokból.",
+    "cta": "Rendelj most!",
+    "chip1": "Hormonmentes",
+    "chip2": "Antibiotikum-mentes",
+    "chip3": "GMO-mentes"
+  },
+  "since": {
+    "eyebrow": "2021 óta",
+    "body": "2021 óta készítünk smash burgereket Komáromban. Minden receptünk saját fejlesztés, amely hosszú kísérletezés és folyamatos tökéletesítés eredménye. Házi készítésű szószaink és a friss, minőségi alapanyagok teszik igazán egyedivé ételeinket."
   },
   "welcome": {
     "small": "Üdvözöljük",

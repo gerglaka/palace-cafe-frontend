@@ -21,9 +21,17 @@
     "en": { "alt": "Angličtina" }
   },
   "hero": {
-    "title": "Toto nie je len burger. Toto je NAŠE burger.",
-    "subtitle": "Objav náš obľúbený burger podľa vlastného receptu – čerstvý, šťavnatý, nezabudnuteľný.",
-    "cta": "Objednaj teraz!"
+    "kicker": "Dokonale ugrilované",
+    "title": "100% BIO Black Angus",
+    "subtitle": "Poctivo pripravené burgre zo 100 % hovädzieho mäsa Black Angus – výnimočná kvalita, šťavnatosť a bohatá chuť. Každý deň z čerstvých, prémiových surovín.",
+    "cta": "Objednaj teraz!",
+    "chip1": "Bez hormónov",
+    "chip2": "Bez antibiotík",
+    "chip3": "Bez GMO"
+  },
+  "since": {
+    "eyebrow": "Od roku 2021",
+    "body": "Od roku 2021 pripravujeme v Komárne poctivé smash burgre. Každý recept sme vytvorili podľa vlastných nápadov a doladili po mnohých testovaniach. Práve naše domáce omáčky a čerstvé, kvalitné suroviny robia naše jedlá výnimočnými."
   },
   "welcome": {
     "small": "Vitajte",

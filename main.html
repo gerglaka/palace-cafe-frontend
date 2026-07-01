@@ -36,8 +36,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     
-    <link rel="preload" href="assets/images/logos/logo-main.png" as="image">
-    <link rel="preload" href="assets/images/backgrounds/bg-hero-1.png" as="image">
+    <link rel="preload" href="assets/images/logos/logo-main-transparent.png" as="image">
+    <link rel="preload" href="assets/images/backgrounds/bg-smashburgers.jpg" as="image">
 </head>
 <body>
     
@@ -68,12 +68,11 @@
 
             <div class="logo-container">
                 <a href="main.html" aria-label="Palace Cafe & Bar kezdőlap">
-                    <img src="assets/images/logos/logo-main.png" alt="Palace Cafe & Bar Logo" class="logo">
+                    <img src="assets/images/logos/logo-main-transparent.png" alt="Palace Cafe & Bar Logo" class="logo">
                 </a>
             </div>
 
             <ul class="nav-menu desktop-nav">
-                <li><a href="menu.html" class="nav-link" data-i18n="nav.menu">Menü</a></li>
                 <li><a href="index.html" class="nav-link highlighted" data-i18n="nav.order">Rendelj online</a></li>
             </ul>
 
@@ -97,11 +96,11 @@
 
         <div class="mobile-menu" id="mobileMenu">
             <ul class="mobile-nav-list">
-                <li><a href="menu.html" class="mobile-nav-link" data-i18n="nav.menu">Menü</a></li>
+                <li><a href="index.html" class="mobile-nav-link" data-i18n="nav.order">Rendelj online</a></li>
                 <li class="mobile-flags">
-                    <button data-lang="hu"><img src="assets/flags/hu.svg" alt="Magyar" data-i18n="lang.hu.alt" class="mobile-flag-icon"></button>
-                    <button data-lang="sk"><img src="assets/flags/sk.svg" alt="Slovenčina" data-i18n="lang.sk.alt" class="mobile-flag-icon"></button>
-                    <button data-lang="en"><img src="assets/flags/en.svg" alt="English" data-i18n="lang.en.alt" class="mobile-flag-icon"></button>
+                    <button data-lang="hu"><img src="assets/images/icons/flag-hu.png" alt="Magyar" data-i18n="lang.hu.alt" class="mobile-flag-icon"></button>
+                    <button data-lang="sk"><img src="assets/images/icons/flag-sk.png" alt="Slovenčina" data-i18n="lang.sk.alt" class="mobile-flag-icon"></button>
+                    <button data-lang="en"><img src="assets/images/icons/flag-en.png" alt="English" data-i18n="lang.en.alt" class="mobile-flag-icon"></button>
                 </li>
             </ul>
         </div>
@@ -110,13 +109,19 @@
     <!-- Hero Section -->
     <section class="hero-section" id="heroSection">
         <div class="hero-background">
-            <div class="hero-slide active" style="background-image: url('assets/images/backgrounds/bg-hero-3.png')"></div>
+            <div class="hero-slide active" style="background-image: url('assets/images/backgrounds/bg-smashburgers.jpg')"></div>
         </div>
-        
+
         <div class="hero-content">
             <div class="hero-text-container">
-                <h1 class="hero-title" data-i18n="hero.title">Ez nem csak egy burger. Ez a MI burgerünk.</h1>
-                <p class="hero-subtitle" data-i18n="hero.subtitle">Fedezd fel a saját recept alapján készült kedvencünket – friss, szaftos, felejthetetlen.</p>
+                <span class="hero-kicker" data-i18n="hero.kicker">Tökéletesre grillezve</span>
+                <h1 class="hero-title" data-i18n="hero.title">100% BIO Black Angus</h1>
+                <p class="hero-subtitle" data-i18n="hero.subtitle">Gondosan elkészített hamburgerek 100% Black Angus marhahúsból – kiemelkedő minőség, szaftosság és gazdag ízvilág. Minden nap friss, prémium alapanyagokból.</p>
+                <ul class="hero-chips">
+                    <li class="hero-chip" data-i18n="hero.chip1">Hormonmentes</li>
+                    <li class="hero-chip" data-i18n="hero.chip2">Antibiotikum-mentes</li>
+                    <li class="hero-chip" data-i18n="hero.chip3">GMO-mentes</li>
+                </ul>
                 <a href="index.html" class="hero-cta-button" data-i18n="hero.cta">Rendelj most!</a>
             </div>
         </div>
@@ -147,61 +152,13 @@
             </div>
         </div>    
         
-        <div class="welcome-bottom"> 
-            <div class="story-continuation">
-                <p data-i18n="story.part1">Tudjuk, hogy sok helyen lehet enni, de nálunk máshogy szól minden. Mert nem csak főzünk – meg akarjuk mutatni, mit jelent igazán jót enni.</p>
-                <p data-i18n="story.part2">Ez a mi ízvilágunk. És most már a tiéd is lehet.</p>
+        <div class="welcome-bottom">
+            <div class="story-continuation since-band">
+                <span class="since-eyebrow" data-i18n="since.eyebrow">2021 óta</span>
+                <p class="since-body" data-i18n="since.body">2021 óta készítünk smash burgereket Komáromban. Minden receptünk saját fejlesztés, amely hosszú kísérletezés és folyamatos tökéletesítés eredménye. Házi készítésű szószaink és a friss, minőségi alapanyagok teszik igazán egyedivé ételeinket.</p>
             </div>
         </div>
 
-        <!-- Food Categories Carousel -->
-        <div class="food-categories" id="foodCategories">
-            <div class="category-carousel">
-                <div class="category-item active" data-category="0">
-                    <div class="category-images">
-                        <div class="background-image">
-                            <img src="assets/images/backgrounds/bg-hamburgers.jpg" alt="Burger háttér" data-i18n="categories.burgers.altBg">
-                        </div>
-                        <div class="plate-image">
-                            <img src="assets/images/food/food-burger-plate.png" alt="Burger tányéron" data-i18n="categories.burgers.altPlate">
-                        </div>
-                    </div>
-                    <h4 class="category-name" data-i18n="categories.burgers">Hamburgerek</h4>
-                </div>
-
-                <div class="category-item" data-category="1">
-                    <div class="category-images">
-                        <div class="background-image">
-                            <img src="assets/images/menu/hot-qurrito.JPG" alt="Quesadilla háttér" data-i18n="categories.qurritos.altBg">
-                        </div>
-                        <div class="plate-image">
-                            <img src="assets/images/food/food-quesadilla-plate.png" alt="Quesadilla tányéron" data-i18n="categories.qurritos.altPlate">
-                        </div>
-                    </div>
-                    <h4 class="category-name" data-i18n="categories.qurritos">Qurritók</h4>
-                </div>
-
-                <div class="category-item" data-category="2">
-                    <div class="category-images">
-                        <div class="background-image">
-                            <img src="assets/images/menu/taco-beef.JPG" alt="Tacos háttér" data-i18n="categories.tacos.altBg">
-                        </div>
-                        <div class="plate-image">
-                            <img src="assets/images/food/food-tacos-plate.png" alt="Tacos tányéron" data-i18n="categories.tacos.altPlate">
-                        </div>
-                    </div>
-                    <h4 class="category-name" data-i18n="categories.tacos">Tacók</h4>
-                </div>
-            </div>
-
-            <div class="category-indicators">
-                <div class="indicator active" data-category="0"></div>
-                <div class="indicator" data-category="1"></div>
-                <div class="indicator" data-category="2"></div>
-            </div>
-            <a href="menu.html" class="menu-button" data-i18n="nav.menu">Menü</a>
-        </div>
-        
         <div class="maps-bar">
             <iframe 
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2665.7!2d18.1269!3d47.7638!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476bad5b8e4b1111%3A0x123456789!2sN%C3%A1mestie%20gen.%20Klapku%209%2C%20945%2001%20Kom%C3%A1rno%2C%20Slovakia!5e0!3m2!1sen!2sus!4v1726396800000!5m2!1sen!2sus"
@@ -272,7 +229,6 @@
         <div class="footer-container">
             <div class="footer-left">
                 <ul class="footer-nav">
-                    <li><a href="menu.html" data-i18n="nav.menu">Menü</a></li>
                     <li><a href="index.html" data-i18n="nav.order">Rendelj Online</a></li>
                     <li><a href="documents/zasady-ochrany-osobnych-udajov.pdf" target="_blank" rel="noopener noreferrer" data-i18n="footer.privacy">Adatvédelmi Nyilatkozat</a></li>
                     <li><a href="#" onclick="window.palaceCookieConsent?.showModal(); return false;" data-i18n="footer.cookies">Süti beállítások</a></li>
@@ -281,7 +237,7 @@
             </div>
 
             <div class="footer-center">
-                <img src="assets/images/logos/logo-main.png" alt="Palace Cafe & Bar" class="footer-logo" data-i18n="footer.logoAlt">
+                <img src="assets/images/logos/logo-main-transparent.png" alt="Palace Cafe & Bar" class="footer-logo" data-i18n="footer.logoAlt">
             </div>
 
             <div class="footer-right">
